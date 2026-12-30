@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">Sayt0&#39;s GitHub Stats, Rank: A-</title>
-        <desc id="descId">Total Commits  (last year) : 4256, Total PRs: 1254, Total Issues: 679, Contributed to (last year): 15</desc>
+        <desc id="descId">Total Commits  (last year) : 4266, Total PRs: 1265, Total Issues: 679, Contributed to (last year): 15</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 89.4366476176179;
+        stroke-dashoffset: 89.43663877232318;
       }
     }
   
